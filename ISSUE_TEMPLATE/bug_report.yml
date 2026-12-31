@@ -1,0 +1,15 @@
+name: Bug report
+description: Report a reproducible issue
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Compiler version and platform
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction and expected/actual behavior
+    validations:
+      required: true

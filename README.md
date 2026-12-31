@@ -1,2 +1,3 @@
-# .github
-Organization profile, community governance, security policies, and reusable CI for the independent Blood ecosystem.
+# Blood Programming Language community hub
+
+[Organization profile](profile/README.md) · [Machine-readable catalog](repositories.json) · [Agent index](llms.txt). Independent community project; local upgrade candidates are not released.
