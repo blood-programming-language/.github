@@ -1,0 +1,14 @@
+namespace blood_community
+
+/// Release labels distinguish experimental packages from releases.
+pub fn valid_release_label(label: str) -> bool {
+    label == "experimental" || label == "released"
+}
+
+pub fn main() -> u8 {
+    if valid_release_label("experimental") && !valid_release_label("unverified") { 0 } else { 1 }
+}
+
+test "example contract" {
+    assert valid_release_label("experimental") && !valid_release_label("unverified")
+}
