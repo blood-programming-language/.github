@@ -1,0 +1,177 @@
+[
+  {
+    "name": "blood-python",
+    "description": "Python C ABI interoperability and native wheel packaging for Blood",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "python",
+      "c-abi",
+      "ffi",
+      "systems-programming",
+      "python-packaging",
+      "ctypes",
+      "native-libraries"
+    ]
+  },
+  {
+    "name": "blood-sandbox",
+    "description": "Capability-based effect policies for AI agent code, filesystem, network, clock and fuel limits",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "agent-sandbox",
+      "algebraic-effects",
+      "security",
+      "ai-infrastructure",
+      "capability-security",
+      "sandbox",
+      "ai-agents",
+      "systems-programming"
+    ]
+  },
+  {
+    "name": "blood-mcp",
+    "description": "Model Context Protocol SDK integrations using Blood and the upstream MCP and JSON-RPC packages",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "mcp-server",
+      "model-context-protocol",
+      "agentic-coding",
+      "json-rpc",
+      "stdio",
+      "ai-agents",
+      "systems-programming"
+    ]
+  },
+  {
+    "name": "blood-harness",
+    "description": "Deterministic local-first agent harness and auditable effect traces",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "agent-harness",
+      "deterministic-execution",
+      "ai-agents",
+      "ai-infrastructure",
+      "execution-tracing",
+      "systems-programming"
+    ]
+  },
+  {
+    "name": "blood-replay",
+    "description": "Deterministic effect trace recording and replay tooling for Blood systems",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "time-travel-debugging",
+      "deterministic-replay",
+      "algebraic-effects",
+      "verification",
+      "audit-trail",
+      "systems-programming",
+      "replay"
+    ]
+  },
+  {
+    "name": "blood-verify-ci",
+    "description": "CI integration for behavioral parity, property verification and effect-permission audits",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "github-actions",
+      "mutation-testing",
+      "formal-verification",
+      "ci-cd",
+      "continuous-integration",
+      "software-testing",
+      "security"
+    ]
+  },
+  {
+    "name": "blood-schema",
+    "description": "Typed schema validation and OpenAPI 3.1 / JSON Schema integrations for Blood",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "json-schema",
+      "openapi",
+      "validation",
+      "schema",
+      "type-safety",
+      "systems-programming"
+    ]
+  },
+  {
+    "name": "blood-pg",
+    "description": "PostgreSQL integration examples and pooling adapters using the upstream Blood pg package",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "postgresql",
+      "database-driver",
+      "algebraic-effects",
+      "sql",
+      "connection-pooling",
+      "systems-programming"
+    ]
+  },
+  {
+    "name": "blood-redis",
+    "description": "Redis and Valkey integration examples and RESP3 adapters using the upstream Blood redis package",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "redis",
+      "valkey",
+      "cache",
+      "systems-programming",
+      "database",
+      "network-programming",
+      "caching"
+    ]
+  },
+  {
+    "name": "blood-wasm-edge",
+    "description": "Build and package Blood services for WebAssembly and WASI edge runtimes",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "wasi",
+      "edge-computing",
+      "wasm",
+      "build-tools",
+      "systems-programming",
+      "webassembly"
+    ]
+  },
+  {
+    "name": "blood-benchmarks",
+    "description": "Reproducible performance, cold-start and memory benchmarks comparing Blood, Python, Rust and Go",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "benchmarks",
+      "performance",
+      "systems-programming",
+      "measurement",
+      "reproducibility",
+      "python"
+    ]
+  },
+  {
+    "name": "awesome-blood-lang",
+    "description": "Curated directory of Blood programming language libraries, agent skills, guides and ecosystem tools",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "awesome-list",
+      "algebraic-effects",
+      "developer-resources",
+      "agent-skills",
+      "documentation",
+      "open-source"
+    ]
+  }
+]

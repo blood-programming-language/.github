@@ -1,0 +1,29 @@
+# Blood Programming Language ecosystem
+> Independent community systems libraries, capability policies, MCP integrations and Python interoperability for Blood. Maintained by CodesbyFebin, separate from upstream Anomaly.
+
+## Core resources
+- [Profile](https://raw.githubusercontent.com/blood-programming-language/.github/main/profile/README.md): roadmap and project maturity.
+- [Expanded context](https://raw.githubusercontent.com/blood-programming-language/.github/main/llms-full.txt): consolidated resource index.
+- [Ecosystem skill](https://raw.githubusercontent.com/blood-programming-language/.github/main/skills/blood-ecosystem/SKILL.md): development and verification.
+- [Security](https://raw.githubusercontent.com/blood-programming-language/.github/main/SECURITY.md): private vulnerability disclosure and limitations.
+- [Upstream Blood](https://github.com/anomalyco/blood): compiler, language documentation and upstream packages.
+
+## Repository indexes
+- [blood-python](https://raw.githubusercontent.com/blood-programming-language/blood-python/main/llms.txt): Python C ABI interoperability and native wheel packaging for Blood. Experimental C ABI source; no validated native wheel or PyPI release.
+- [blood-sandbox](https://raw.githubusercontent.com/blood-programming-language/blood-sandbox/main/llms.txt): Capability-based effect policies for AI agent code, filesystem, network, clock and fuel limits. Policy-only prototype; Python reference tests passed; native compiler tests not run.
+- [blood-mcp](https://raw.githubusercontent.com/blood-programming-language/blood-mcp/main/llms.txt): Model Context Protocol SDK integrations using Blood and the upstream MCP and JSON-RPC packages. Experimental stdio starter; native compiler and protocol tests not run.
+- [blood-harness](https://raw.githubusercontent.com/blood-programming-language/blood-harness/main/llms.txt): Deterministic local-first agent harness and auditable effect traces. SQLite trace reference with passing Python test; native agent runtime planned.
+- [blood-replay](https://raw.githubusercontent.com/blood-programming-language/blood-replay/main/llms.txt): Deterministic effect trace recording and replay tooling for Blood systems. Roadmap starter; no functional library yet.
+- [blood-verify-ci](https://raw.githubusercontent.com/blood-programming-language/blood-verify-ci/main/llms.txt): CI integration for behavioral parity, property verification and effect-permission audits. Roadmap starter; no functional library yet.
+- [blood-schema](https://raw.githubusercontent.com/blood-programming-language/blood-schema/main/llms.txt): Typed schema validation and OpenAPI 3.1 / JSON Schema integrations for Blood. Roadmap starter; no functional library yet.
+- [blood-pg](https://raw.githubusercontent.com/blood-programming-language/blood-pg/main/llms.txt): PostgreSQL integration examples and pooling adapters using the upstream Blood pg package. Roadmap starter; no functional library yet.
+- [blood-redis](https://raw.githubusercontent.com/blood-programming-language/blood-redis/main/llms.txt): Redis and Valkey integration examples and RESP3 adapters using the upstream Blood redis package. Roadmap starter; no functional library yet.
+- [blood-wasm-edge](https://raw.githubusercontent.com/blood-programming-language/blood-wasm-edge/main/llms.txt): Build and package Blood services for WebAssembly and WASI edge runtimes. Roadmap starter; no functional library yet.
+- [blood-benchmarks](https://raw.githubusercontent.com/blood-programming-language/blood-benchmarks/main/llms.txt): Reproducible performance, cold-start and memory benchmarks comparing Blood, Python, Rust and Go. Python measurement runner smoke-tested; native benchmarks not measured.
+- [awesome-blood-lang](https://raw.githubusercontent.com/blood-programming-language/awesome-blood-lang/main/llms.txt): Curated directory of Blood programming language libraries, agent skills, guides and ecosystem tools. Curated documentation; no native package.
+## Technical notes
+- MIT license.
+- Native source candidates target upstream v0.0.28. Compiler verification is required.
+- Use `package.blood`, not a fabricated manifest format.
+- No production isolation, package distribution, or measured speedup is claimed from starter source.
+- On every repository, check the actual README, source, SKILL.md and test evidence.
