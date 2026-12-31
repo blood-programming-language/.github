@@ -184,7 +184,7 @@
     "description": "Fixed-workload cold-process benchmark with stdout parity",
     "source": "bench.py",
     "verify": "blood check && blood test && blood lint && python3 compare_languages.py --runs 15",
-    "limits": "Trusted commands only; includes process launch. Measurements are machine- and workload-specific; full four-language results pending.",
+    "limits": "Trusted commands only; includes process launch. Measurements are machine- and workload-specific; four-language CI results recorded; general language performance is not inferred.",
     "topics": [
       "blood-lang",
       "blood-programming-language",
