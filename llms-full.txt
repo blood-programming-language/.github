@@ -1,195 +1,283 @@
-# Blood Programming Language ecosystem
-> Independent community systems libraries, capability policies, MCP integrations and Python interoperability for Blood. Maintained by CodesbyFebin, separate from upstream Anomaly.
+# Blood Programming Language — technical catalog
 
-## Core resources
-- [Profile](https://raw.githubusercontent.com/blood-programming-language/.github/main/profile/README.md): roadmap and project maturity.
-- [Expanded context](https://raw.githubusercontent.com/blood-programming-language/.github/main/llms-full.txt): consolidated resource index.
-- [Ecosystem skill](https://raw.githubusercontent.com/blood-programming-language/.github/main/skills/blood-ecosystem/SKILL.md): development and verification.
-- [Security](https://raw.githubusercontent.com/blood-programming-language/.github/main/SECURITY.md): private vulnerability disclosure and limitations.
-- [Upstream Blood](https://github.com/anomalyco/blood): compiler, language documentation and upstream packages.
-
-## Repository indexes
-- [blood-python](https://raw.githubusercontent.com/blood-programming-language/blood-python/main/llms.txt): Python C ABI interoperability and native wheel packaging for Blood. Experimental C ABI source; no validated native wheel or PyPI release.
-- [blood-sandbox](https://raw.githubusercontent.com/blood-programming-language/blood-sandbox/main/llms.txt): Capability-based effect policies for AI agent code, filesystem, network, clock and fuel limits. Policy-only prototype; Python reference tests passed; native compiler tests not run.
-- [blood-mcp](https://raw.githubusercontent.com/blood-programming-language/blood-mcp/main/llms.txt): Model Context Protocol SDK integrations using Blood and the upstream MCP and JSON-RPC packages. Experimental stdio starter; native compiler and protocol tests not run.
-- [blood-harness](https://raw.githubusercontent.com/blood-programming-language/blood-harness/main/llms.txt): Deterministic local-first agent harness and auditable effect traces. SQLite trace reference with passing Python test; native agent runtime planned.
-- [blood-replay](https://raw.githubusercontent.com/blood-programming-language/blood-replay/main/llms.txt): Deterministic effect trace recording and replay tooling for Blood systems. Roadmap starter; no functional library yet.
-- [blood-verify-ci](https://raw.githubusercontent.com/blood-programming-language/blood-verify-ci/main/llms.txt): CI integration for behavioral parity, property verification and effect-permission audits. Roadmap starter; no functional library yet.
-- [blood-schema](https://raw.githubusercontent.com/blood-programming-language/blood-schema/main/llms.txt): Typed schema validation and OpenAPI 3.1 / JSON Schema integrations for Blood. Roadmap starter; no functional library yet.
-- [blood-pg](https://raw.githubusercontent.com/blood-programming-language/blood-pg/main/llms.txt): PostgreSQL integration examples and pooling adapters using the upstream Blood pg package. Roadmap starter; no functional library yet.
-- [blood-redis](https://raw.githubusercontent.com/blood-programming-language/blood-redis/main/llms.txt): Redis and Valkey integration examples and RESP3 adapters using the upstream Blood redis package. Roadmap starter; no functional library yet.
-- [blood-wasm-edge](https://raw.githubusercontent.com/blood-programming-language/blood-wasm-edge/main/llms.txt): Build and package Blood services for WebAssembly and WASI edge runtimes. Roadmap starter; no functional library yet.
-- [blood-benchmarks](https://raw.githubusercontent.com/blood-programming-language/blood-benchmarks/main/llms.txt): Reproducible performance, cold-start and memory benchmarks comparing Blood, Python, Rust and Go. Python measurement runner smoke-tested; native benchmarks not measured.
-- [awesome-blood-lang](https://raw.githubusercontent.com/blood-programming-language/awesome-blood-lang/main/llms.txt): Curated directory of Blood programming language libraries, agent skills, guides and ecosystem tools. Curated documentation; no native package.
-## Technical notes
-- MIT license.
-- Native source candidates target upstream v0.0.28. Compiler verification is required.
-- Use `package.blood`, not a fabricated manifest format.
-- No production isolation, package distribution, or measured speedup is claimed from starter source.
-- On every repository, check the actual README, source, SKILL.md and test evidence.
-
-
-## Organization profile
-![Blood Programming Language — independent community ecosystem](https://raw.githubusercontent.com/blood-programming-language/.github/main/assets/banner.png)
-
-# Blood Programming Language
-
-**Independent open-source systems infrastructure for Blood: Python interoperability, capability policies, MCP tooling, and deterministic agent infrastructure.**
-
-Maintained by [@CodesbyFebin](https://github.com/CodesbyFebin). The upstream language and compiler are maintained by [Anomaly](https://github.com/anomalyco/blood).
-
-[MIT-licensed repositories](https://github.com/blood-programming-language?tab=repositories) · [Ecosystem discussions](https://github.com/blood-programming-language/.github/discussions) · [Sponsor](https://github.com/sponsors/CodesbyFebin)
-
-## Ecosystem repositories
-
-All twelve repository names already exist on GitHub. Source maturity is tracked separately from repository creation.
-
-| Repository | Focus | Bootstrap maturity |
-|---|---|---|
-| [blood-python](https://github.com/blood-programming-language/blood-python) | Python C ABI interoperability and native wheel packaging for Blood | Experimental C ABI source; no validated native wheel or PyPI release. |
-| [blood-sandbox](https://github.com/blood-programming-language/blood-sandbox) | Capability-based effect policies for AI agent code, filesystem, network, clock and fuel limits | Policy-only prototype; Python reference tests passed; native compiler tests not run. |
-| [blood-mcp](https://github.com/blood-programming-language/blood-mcp) | Model Context Protocol SDK integrations using Blood and the upstream MCP and JSON-RPC packages | Experimental stdio starter; native compiler and protocol tests not run. |
-| [blood-harness](https://github.com/blood-programming-language/blood-harness) | Deterministic local-first agent harness and auditable effect traces | SQLite trace reference with passing Python test; native agent runtime planned. |
-| [blood-replay](https://github.com/blood-programming-language/blood-replay) | Deterministic effect trace recording and replay tooling for Blood systems | Roadmap starter |
-| [blood-verify-ci](https://github.com/blood-programming-language/blood-verify-ci) | CI integration for behavioral parity, property verification and effect-permission audits | Roadmap starter |
-| [blood-schema](https://github.com/blood-programming-language/blood-schema) | Typed schema validation and OpenAPI 3.1 / JSON Schema integrations for Blood | Roadmap starter |
-| [blood-pg](https://github.com/blood-programming-language/blood-pg) | PostgreSQL integration examples and pooling adapters using the upstream Blood pg package | Roadmap starter |
-| [blood-redis](https://github.com/blood-programming-language/blood-redis) | Redis and Valkey integration examples and RESP3 adapters using the upstream Blood redis package | Roadmap starter |
-| [blood-wasm-edge](https://github.com/blood-programming-language/blood-wasm-edge) | Build and package Blood services for WebAssembly and WASI edge runtimes | Roadmap starter |
-| [blood-benchmarks](https://github.com/blood-programming-language/blood-benchmarks) | Reproducible performance, cold-start and memory benchmarks comparing Blood, Python, Rust and Go | Python measurement runner smoke-tested; native benchmarks not measured. |
-| [awesome-blood-lang](https://github.com/blood-programming-language/awesome-blood-lang) | Curated directory of Blood programming language libraries, agent skills, guides and ecosystem tools | Curated documentation; no native package. |
-
-## Choose where to start
-
-| Developer need | Project |
-|---|---|
-| Build an MCP tool over standard input and output | [blood-mcp](https://github.com/blood-programming-language/blood-mcp) |
-| Evaluate filesystem, network and fuel policy decisions | [blood-sandbox](https://github.com/blood-programming-language/blood-sandbox) |
-| Explore native Python interop | [blood-python](https://github.com/blood-programming-language/blood-python) |
-| Study deterministic trace recording | [blood-harness](https://github.com/blood-programming-language/blood-harness) |
-| Find upstream libraries and guides | [awesome-blood-lang](https://github.com/blood-programming-language/awesome-blood-lang) |
-
-## AI agent resources
-- [LLM index](https://raw.githubusercontent.com/blood-programming-language/.github/main/llms.txt)
-- [Expanded LLM context](https://raw.githubusercontent.com/blood-programming-language/.github/main/llms-full.txt)
-- [Ecosystem agent skill](https://raw.githubusercontent.com/blood-programming-language/.github/main/skills/blood-ecosystem/SKILL.md)
-- [Upstream Blood compiler and documentation](https://github.com/anomalyco/blood)
-
-## Governance
-[Contributing](https://github.com/blood-programming-language/.github/blob/main/CONTRIBUTING.md) · [Security policy](https://github.com/blood-programming-language/.github/blob/main/SECURITY.md) · [Code of conduct](https://github.com/blood-programming-language/.github/blob/main/CODE_OF_CONDUCT.md)
-
-Blood is pre-alpha. Experimental native code must be compiled and tested before release. Capability policies do not isolate untrusted machine code; use OS-enforced containment. We report only measured benchmarks and verified release artifacts.
-
-
-## Ecosystem skill
----
-name: blood-ecosystem
-description: Work on independent Blood ecosystem repositories, documentation, indexing, and verification. Use when planning or publishing changes to blood-programming-language.
-metadata:
-  triggers: "Blood packages, ecosystem governance, repository metadata, agent discovery, verification"
----
-# Blood ecosystem engineering
-
-Read the local README, AGENTS.md and the upstream Blood skill. Always use the pinned compiler; the upstream language is pre-alpha.
-
-Before adding a library inspect `blood pkg search`, `blood map --sig`, and `blood pkg add NAME --dry-run`. Use `package.blood` and narrow capability grants explicitly. Never invent syntax. For public functions document parameter ownership, `needs` and `fails`; for native exports, validate ABI sizes and trap reporting.
-
-Run `blood check`, `blood lint`, `blood map` and `blood test` after native code changes. Capture toolchain version, platform, exact commands and test output. For documentation-only projects, run metadata checks, not invented native tests. Use deterministic handlers for tests without claiming OS-level isolation, and report unverified claims as roadmap goals.
-
-
-## Project quickstarts and limits
-### blood-python
-Build Python bindings for a small native checksum function.
-Writable contiguous buffers only for zero-copy; test ABI and trap handling.
-```sh
-blood check
-blood test
-python3 -m pip wheel . --no-deps -w dist
-```
-
-### blood-sandbox
-Test policy decisions before wiring independently enforced isolation.
-OS process isolation for adversarial code remains mandatory.
-```sh
-python3 -m unittest discover -s tests
-blood check
-blood test
-```
-
-### blood-mcp
-Connect a local agent to a small MCP tool catalog.
-Use the upstream bounded stdio runner; do not implement an ad-hoc JSON parser.
-```sh
-blood pkg lock
-blood check
-blood test
-blood build blood_mcp.main -o blood-mcp-demo
-python3 tests/test_stdio.py ./blood-mcp-demo
-```
-
-### blood-harness
-Inspect a replayable append-only trace record.
-The reference ledger is not a native or authenticated agent execution runtime.
-```sh
-python3 -m unittest discover -s reference
-```
-
-### blood-replay
-Plan effect trace record and playback formats.
-Only a package-identity starter exists; replay is planned.
-```sh
-blood check
-blood test
-```
-
-### blood-verify-ci
-Plan CI integrations and inspect shared verification workflows.
-No independently implemented parity engine or published Action yet.
-```sh
-blood check
-blood test
-```
-
-### blood-schema
-Design a schema and validation integration.
-Use existing upstream packages rather than claiming a schema generator exists.
-```sh
-blood check
-blood test
-```
-
-### blood-pg
-Plan adapters around the upstream PostgreSQL package.
-No independent wire-protocol or connection pool implementation yet.
-```sh
-blood check
-blood test
-```
-
-### blood-redis
-Plan an integration using the upstream Redis package.
-No independent RESP3 client implementation yet.
-```sh
-blood check
-blood test
-```
-
-### blood-wasm-edge
-Plan edge build and packaging workflows.
-No validated WASI or Cloudflare deployment or size result.
-```sh
-blood check
-blood test
-```
-
-### blood-benchmarks
-Measure the Python checksum baseline and optionally a validated native library.
-Docker startup and ABI calls measure different things; do not compare them as isolation equivalents.
-```sh
-python3 benchmark.py --runs 20 --out results.json
-```
-
-### awesome-blood-lang
-Find upstream documentation and ecosystem project links.
-Only list verifiable resources; mark roadmaps and experimental sources accurately.
-
+[
+  {
+    "name": "awesome-blood-lang",
+    "description": "Curated Blood programming language libraries and developer resources",
+    "source": "validate.py",
+    "verify": "python3 validate.py",
+    "limits": "Curated resource list, not a registry; local schema checks do not verify live external links.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "awesome-list",
+      "developer-resources"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/awesome-blood-lang/"
+  },
+  {
+    "name": "blood-mcp",
+    "description": "MCP stdio greet example using upstream Blood MCP",
+    "source": "main.blood",
+    "verify": "blood check && blood test && blood lint && blood build -o blood_mcp && python3 test_stdio.py ./blood_mcp",
+    "limits": "One greeting tool; not a replacement for upstream MCP or a production service.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "model-context-protocol",
+      "mcp",
+      "json-rpc"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-mcp/"
+  },
+  {
+    "name": "blood-sandbox",
+    "description": "Blood capability-path validation examples",
+    "source": "lib.blood",
+    "verify": "blood check && blood test && blood lint",
+    "limits": "String checks only; no symlink or kernel isolation. Use OS sandboxing for untrusted code.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "capability-security",
+      "algebraic-effects"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-sandbox/"
+  },
+  {
+    "name": "blood-harness",
+    "description": "Local policy-controlled AI agent runner and audit traces",
+    "source": "agent.py",
+    "verify": "python3 -m unittest discover -v",
+    "limits": "Python reference, trusted toolchain only; optional model endpoint, not OS isolation.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "agent-harness",
+      "ai-agents",
+      "deterministic-replay"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-harness/"
+  },
+  {
+    "name": "blood-python",
+    "description": "Blood C ABI interoperability with Python ctypes",
+    "source": "lib.blood",
+    "verify": "blood build blood_python --emit cdylib --emit-header blood_python.h -o libblood_python.so && python3 -m unittest discover -v",
+    "limits": "One scalar addition API; Linux reference, no zero-copy arrays or published wheels.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "python",
+      "ffi",
+      "c-abi"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-python/"
+  },
+  {
+    "name": "blood-replay",
+    "description": "Verify and compare recorded local agent traces",
+    "source": "replay.py",
+    "verify": "python3 -m unittest discover -v",
+    "limits": "No tool execution during replay; external trusted hash required; not authenticated signatures.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "record-replay",
+      "deterministic-replay"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-replay/"
+  },
+  {
+    "name": "blood-schema",
+    "description": "Blood integer range and byte-length validation primitives",
+    "source": "lib.blood",
+    "verify": "blood check && blood test && blood lint",
+    "limits": "Not a full JSON Schema or OpenAPI implementation.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "validation",
+      "systems-programming"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-schema/"
+  },
+  {
+    "name": "blood-verify-ci",
+    "description": "Repository trust-file and local link evidence gate",
+    "source": "verify.py",
+    "verify": "python3 -m unittest discover -v",
+    "limits": "Local checks, not a security certification or search score.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "github-actions",
+      "ci-cd",
+      "static-analysis"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-verify-ci/"
+  },
+  {
+    "name": "blood-pg",
+    "description": "Blood PostgreSQL SQLSTATE classification examples",
+    "source": "lib.blood",
+    "verify": "blood check && blood test && blood lint",
+    "limits": "No database driver or network connection; use upstream pg.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "postgresql",
+      "sqlstate"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-pg/"
+  },
+  {
+    "name": "blood-redis",
+    "description": "Blood Redis ASCII key-component validation examples",
+    "source": "lib.blood",
+    "verify": "blood check && blood test && blood lint",
+    "limits": "No Redis transport or wire protocol; use upstream redis.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "redis",
+      "valkey"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-redis/"
+  },
+  {
+    "name": "blood-wasm-edge",
+    "description": "Minimal WASI output runtime and Blood Wasm example",
+    "source": "run.js",
+    "verify": "cd example && blood build hello.main --target wasm32-wasip1 -o hello.wasm && cd .. && node --test test.js",
+    "limits": "Only minimal WASI output and exit; not production edge hosting.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "webassembly",
+      "wasi"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-wasm-edge/"
+  },
+  {
+    "name": "blood-benchmarks",
+    "description": "Reproducible cold-process benchmark with stdout parity",
+    "source": "bench.py",
+    "verify": "python3 -m unittest discover -v",
+    "limits": "Trusted commands only; timings include startup, not a comparative language result.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "benchmarks",
+      "performance"
+    ],
+    "existing": true,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-benchmarks/"
+  },
+  {
+    "name": "blood-vscode",
+    "description": "Unofficial VS Code extension for Blood highlighting and LSP",
+    "source": "extension-core.js",
+    "verify": "npm test",
+    "limits": "Mocked editor tests and real LSP smoke test; actual VS Code host/marketplace not exercised.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "vscode",
+      "language-server",
+      "syntax-highlighting"
+    ],
+    "existing": false,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-vscode/"
+  },
+  {
+    "name": "blood-migrate",
+    "description": "Workspace assessment and restricted Python-to-Blood arithmetic migration",
+    "source": "migrate.py",
+    "verify": "python3 -m unittest discover -v",
+    "limits": "Scans multiple languages. Converts only typed, pure integer arithmetic functions with signed 16-bit inputs; no whole-app conversion.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "code-migration",
+      "python",
+      "developer-tools"
+    ],
+    "existing": false,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-migrate/"
+  },
+  {
+    "name": "blood-playground",
+    "description": "Loopback-only Blood editor with local compiler and browser Wasm worker",
+    "source": "server.py",
+    "verify": "python3 -m unittest -v test.py test_http.py",
+    "limits": "Local trusted source only, not a public hosted compiler; minimal WASI.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "webassembly",
+      "playground",
+      "developer-tools"
+    ],
+    "existing": false,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-playground/"
+  },
+  {
+    "name": "setup-blood",
+    "description": "Pinned Linux x86-64 Blood toolchain installation action",
+    "source": "setup.sh",
+    "verify": "sh -n setup.sh",
+    "limits": "Compiler archive digest pinned; GitHub-hosted action run pending; Windows/macOS unsupported by this action.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "github-actions",
+      "ci-cd"
+    ],
+    "existing": false,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/setup-blood/"
+  },
+  {
+    "name": "blood-programming-language.github.io",
+    "description": "Static Blood language community documentation and project index",
+    "source": "build.py",
+    "verify": "python3 build.py && python3 test_site.py",
+    "limits": "Candidate site; actual deployment, Google indexing and Search Console not verified.",
+    "topics": [
+      "blood-lang",
+      "blood-programming-language",
+      "documentation",
+      "github-pages"
+    ],
+    "existing": false,
+    "status": "local-candidate",
+    "website": "https://blood-programming-language.github.io/libraries/blood-programming-language.github.io/"
+  }
+]

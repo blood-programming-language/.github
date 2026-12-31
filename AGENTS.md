@@ -1,3 +1,3 @@
-# Agent instructions
+# Agent workflow
 
-Read `SKILL.md`, `CONTRIBUTING.md`, `SECURITY.md`, and the upstream Blood skill. Keep metadata accurate and never add release or benchmark claims without reproducible evidence.
+Read repository scopes. Only make reviewable branches; never bypass policies, publish claims without evidence or submit automated upstream reports.
