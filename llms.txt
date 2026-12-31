@@ -1,27 +1,27 @@
-# Blood Programming Language
+# Blood Programming Language — independent community projects
 
-> Independent community tooling for Blood. Entries describe local candidate upgrades, not verified public releases.
+> Experimental libraries, examples and developer tools maintained by CodesbyFebin.
 
-## Existing repositories
-- [awesome-blood-lang](https://github.com/blood-programming-language/awesome-blood-lang): Curated Blood programming language libraries and developer resources
-- [blood-mcp](https://github.com/blood-programming-language/blood-mcp): MCP stdio greet example using upstream Blood MCP
-- [blood-sandbox](https://github.com/blood-programming-language/blood-sandbox): Blood capability-path validation examples
-- [blood-harness](https://github.com/blood-programming-language/blood-harness): Local policy-controlled AI agent runner and audit traces
-- [blood-python](https://github.com/blood-programming-language/blood-python): Blood C ABI interoperability with Python ctypes
-- [blood-replay](https://github.com/blood-programming-language/blood-replay): Verify and compare recorded local agent traces
-- [blood-schema](https://github.com/blood-programming-language/blood-schema): Blood integer range and byte-length validation primitives
-- [blood-verify-ci](https://github.com/blood-programming-language/blood-verify-ci): Repository trust-file and local link evidence gate
-- [blood-pg](https://github.com/blood-programming-language/blood-pg): Blood PostgreSQL SQLSTATE classification examples
-- [blood-redis](https://github.com/blood-programming-language/blood-redis): Blood Redis ASCII key-component validation examples
-- [blood-wasm-edge](https://github.com/blood-programming-language/blood-wasm-edge): Minimal WASI output runtime and Blood Wasm example
-- [blood-benchmarks](https://github.com/blood-programming-language/blood-benchmarks): Reproducible cold-process benchmark with stdout parity
+## Projects
+- [awesome-blood-lang](https://github.com/blood-programming-language/awesome-blood-lang): Curated Blood programming language libraries and developer resources. Curated links, not an official package registry. Local schema checks do not verify external URLs.
+- [blood-mcp](https://github.com/blood-programming-language/blood-mcp): MCP stdio examples with greet and allowlisted file_read. Not an OS sandbox. Reads only README.md and GUIDE.md from a trusted working directory; rejects symlinks and limits reads to 64 KiB. Hardlinks and a compromised working directory are outside its security boundary.
+- [blood-sandbox](https://github.com/blood-programming-language/blood-sandbox): Blood lexical filesystem and DNS endpoint capability policy helpers. Application-level string checks only; not confinement, symlink resolution, DNS resolution or network enforcement. Use OS isolation and separately verify resolved IP addresses.
+- [blood-harness](https://github.com/blood-programming-language/blood-harness): Local policy-controlled AI agent runner and audit traces. Python reference, trusted toolchain only; optional model endpoint, not OS isolation.
+- [blood-python](https://github.com/blood-programming-language/blood-python): Blood C ABI scalar examples and installable Python ctypes wrapper. Linux reference: i32 addition with widened result, f64 addition and UTF-8 byte length. Wrapper wheel requires a separately compiled native library. No PyPI release or zero-copy claim.
+- [blood-replay](https://github.com/blood-programming-language/blood-replay): Verify and compare recorded local agent traces. No tool execution during replay; external trusted hash required; not authenticated signatures.
+- [blood-schema](https://github.com/blood-programming-language/blood-schema): Blood integer range and byte-length validation primitives. Not a full JSON Schema or OpenAPI implementation.
+- [blood-verify-ci](https://github.com/blood-programming-language/blood-verify-ci): Repository evidence and recorded behavioral parity gate. Recorded tool-permission audit only, not static effect analysis or a cryptographic signature.
+- [blood-pg](https://github.com/blood-programming-language/blood-pg): Blood PostgreSQL SQLSTATE classification examples. No database driver or network connection; use upstream pg.
+- [blood-redis](https://github.com/blood-programming-language/blood-redis): Blood Redis ASCII key-component validation examples. No Redis transport or wire protocol; use upstream redis.
+- [blood-wasm-edge](https://github.com/blood-programming-language/blood-wasm-edge): Minimal WASI output runtime and Blood Wasm example. Only minimal WASI output and exit; not production edge hosting.
+- [blood-benchmarks](https://github.com/blood-programming-language/blood-benchmarks): Fixed-workload cold-process benchmark with stdout parity. Trusted commands only; includes process launch. Measurements are machine- and workload-specific; four-language CI results recorded; general language performance is not inferred.
+- [blood-vscode](https://github.com/blood-programming-language/blood-vscode): Unofficial VS Code extension for Blood highlighting and LSP. Mocked editor tests and real LSP smoke test; actual VS Code host/marketplace not exercised.
+- [blood-migrate](https://github.com/blood-programming-language/blood-migrate): Workspace assessment and restricted Python-to-Blood arithmetic migration. Scans multiple languages. Converts only typed, pure integer arithmetic functions with signed 16-bit inputs; no whole-app conversion.
+- [blood-playground](https://github.com/blood-programming-language/blood-playground): Loopback-only Blood editor with local compiler and browser Wasm worker. Local trusted source only, not a public hosted compiler; minimal WASI.
+- [setup-blood](https://github.com/blood-programming-language/setup-blood): Checksum-pinned Linux x86-64 Blood 0.0.28 composite action. Linux x86-64 only. Requires the toolchain prerequisites and online access or a trusted local archive.
+- [blood-programming-language.github.io](https://github.com/blood-programming-language/blood-programming-language.github.io): Static Blood language community documentation and project index. Candidate site; actual deployment, Google indexing and Search Console not verified.
 
-## Proposed projects
-- blood-vscode: Unofficial VS Code extension for Blood highlighting and LSP
-- blood-migrate: Workspace assessment and restricted Python-to-Blood arithmetic migration
-- blood-playground: Loopback-only Blood editor with local compiler and browser Wasm worker
-- setup-blood: Pinned Linux x86-64 Blood toolchain installation action
-- blood-programming-language.github.io: Static Blood language community documentation and project index
-
-- [Catalog](repositories.json)
+## Resources
+- [Documentation](https://blood-programming-language.github.io/)
+- [Governance](CONTRIBUTING.md)
 - [Upstream](https://github.com/anomalyco/blood)
