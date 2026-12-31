@@ -13,7 +13,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/awesome-blood-lang/"
+    "website": "https://blood-programming-language.github.io/libraries-awesome-blood-lang.html"
   },
   {
     "name": "blood-mcp",
@@ -30,7 +30,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-mcp/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-mcp.html"
   },
   {
     "name": "blood-sandbox",
@@ -46,7 +46,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-sandbox/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-sandbox.html"
   },
   {
     "name": "blood-harness",
@@ -63,7 +63,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-harness/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-harness.html"
   },
   {
     "name": "blood-python",
@@ -80,7 +80,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-python/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-python.html"
   },
   {
     "name": "blood-replay",
@@ -96,7 +96,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-replay/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-replay.html"
   },
   {
     "name": "blood-schema",
@@ -112,7 +112,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-schema/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-schema.html"
   },
   {
     "name": "blood-verify-ci",
@@ -129,7 +129,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-verify-ci/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-verify-ci.html"
   },
   {
     "name": "blood-pg",
@@ -145,7 +145,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-pg/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-pg.html"
   },
   {
     "name": "blood-redis",
@@ -161,7 +161,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-redis/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-redis.html"
   },
   {
     "name": "blood-wasm-edge",
@@ -177,7 +177,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-wasm-edge/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-wasm-edge.html"
   },
   {
     "name": "blood-benchmarks",
@@ -193,7 +193,7 @@
     ],
     "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-benchmarks/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-benchmarks.html"
   },
   {
     "name": "blood-vscode",
@@ -208,9 +208,9 @@
       "language-server",
       "syntax-highlighting"
     ],
-    "existing": false,
+    "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-vscode/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-vscode.html"
   },
   {
     "name": "blood-migrate",
@@ -225,9 +225,9 @@
       "python",
       "developer-tools"
     ],
-    "existing": false,
+    "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-migrate/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-migrate.html"
   },
   {
     "name": "blood-playground",
@@ -242,9 +242,9 @@
       "playground",
       "developer-tools"
     ],
-    "existing": false,
+    "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-playground/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-playground.html"
   },
   {
     "name": "setup-blood",
@@ -258,9 +258,9 @@
       "github-actions",
       "ci-cd"
     ],
-    "existing": false,
+    "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/setup-blood/"
+    "website": "https://blood-programming-language.github.io/libraries-setup-blood.html"
   },
   {
     "name": "blood-programming-language.github.io",
@@ -274,8 +274,8 @@
       "documentation",
       "github-pages"
     ],
-    "existing": false,
+    "existing": true,
     "status": "experimental",
-    "website": "https://blood-programming-language.github.io/libraries/blood-programming-language.github.io/"
+    "website": "https://blood-programming-language.github.io/libraries-blood-programming-language.github.io.html"
   }
 ]
